@@ -45,6 +45,9 @@ export function Header() {
 
   const isActive = (href: string) => !href.startsWith("/#") && pathname.startsWith(href.replace(/\/$/, ""));
 
+  // The home page carries its own editorial navbar inside the hero
+  if (pathname === "/") return null;
+
   return (
     <header className="site-header">
       <div className="site-header__inner">

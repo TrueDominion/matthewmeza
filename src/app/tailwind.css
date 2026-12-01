@@ -1,0 +1,11 @@
+/*
+ * Tailwind utilities only, for shadcn-style components in src/components/ui.
+ * Preflight (Tailwind's reset) is deliberately not imported, so the site's own
+ * styles in globals.css are unaffected.
+ */
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities) source(none);
+
+@source "../components/ui";
+@source not inline("container fine hidden outline filter blur resize lowercase");

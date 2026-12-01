@@ -1,10 +1,11 @@
 import type { Metadata, Viewport } from "next";
-import { DM_Sans, IBM_Plex_Mono } from "next/font/google";
+import { DM_Sans, IBM_Plex_Mono, Inter } from "next/font/google";
 import { site } from "@/content";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { Reveal } from "@/components/Reveal";
 import { RevealObserver } from "@/components/RevealObserver";
+import "./tailwind.css";
 import "./globals.css";
 
 const sans = DM_Sans({
@@ -18,6 +19,14 @@ const mono = IBM_Plex_Mono({
   subsets: ["latin"],
   weight: ["400", "500"],
   variable: "--font-mono",
+  display: "swap",
+});
+
+// Display face for the home hero's giant name (Inter Black)
+const display = Inter({
+  subsets: ["latin"],
+  weight: ["900"],
+  variable: "--font-inter",
   display: "swap",
 });
 
@@ -70,7 +79,7 @@ const personSchema = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" data-theme="light" className={`${sans.variable} ${mono.variable}`} suppressHydrationWarning>
+    <html lang="en" data-theme="light" className={`${sans.variable} ${mono.variable} ${display.variable}`} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
         <script
