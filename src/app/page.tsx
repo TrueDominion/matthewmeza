@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { approach, capabilities, connect, focus, framework, hero, metrics, site } from "@/content";
-import { AnimatedMark } from "@/components/AnimatedMark";
+import { Elias } from "@/components/ui/elias-author-hero";
 import { Reveal } from "@/components/Reveal";
 import { Section, SectionHead } from "@/components/Section";
 import { ArrowRight, LinkedIn, Mail } from "@/components/Icons";
@@ -8,30 +8,44 @@ import { ArrowRight, LinkedIn, Mail } from "@/components/Icons";
 export default function Home() {
   return (
     <>
-      {/* Hero */}
-      <section className="hero" aria-labelledby="hero-title">
+      {/* Hero: editorial name, cut-out portrait and the home navbar */}
+      <Elias
+        className="mm-elias"
+        brand={{ name: "Meza", href: "/" }}
+        navLinks={{
+          left: [
+            { label: "Approach", href: "#approach" },
+            { label: "Capabilities", href: "#capabilities" },
+          ],
+          right: [
+            { label: "Frameworks", href: framework.href },
+            { label: "About", href: "/about/" },
+          ],
+        }}
+        navCta={{ label: "Get in touch", href: `mailto:${site.email}` }}
+        navStatus={{ label: site.role, detail: "Al Ain, UAE" }}
+        name={{ first: "Matthew", last: "Meza" }}
+        intro={{
+          roles: ["Finance", "Strategy", "Operations"],
+          headline: [hero.headlineLead, hero.headlineMark],
+          description: hero.subline,
+        }}
+        portrait={{
+          src: "/images/portrait-cutout.webp",
+          alt: "Matthew Meza in a grey linen jacket and white shirt",
+          width: 1240,
+          height: 1400,
+        }}
+        socialLinks={[
+          { label: "LinkedIn", href: site.linkedin },
+          { label: "Email", href: `mailto:${site.email}` },
+        ]}
+      />
+
+      {/* Proof points */}
+      <section className="hero hero--after" aria-label="Selected results">
         <div className="container">
-          <AnimatedMark />
-          <Reveal>
-            <p className="eyebrow eyebrow--center">{hero.eyebrow}</p>
-          </Reveal>
-          <Reveal y="0.25rem">
-            <h1 id="hero-title" className="hero__title">
-              {hero.headlineLead} <span className="underline">{hero.headlineMark}</span>
-            </h1>
-          </Reveal>
-          <Reveal y="0.5rem" delay={200}>
-            <p className="hero__sub">{hero.subline}</p>
-          </Reveal>
-          <Reveal delay={400} className="hero__actions">
-            <a className="btn btn--primary" href={`mailto:${site.email}`}>
-              Get in touch <ArrowRight />
-            </a>
-            <Link className="btn btn--secondary" href="/about/">
-              About Matthew <ArrowRight />
-            </Link>
-          </Reveal>
-          <Reveal as="figure" y="1rem" delay={600} className="hero__band">
+          <Reveal as="figure" y="1rem" onScroll className="hero__band">
             <img
               src="/images/bridge-1600.jpg"
               srcSet="/images/bridge-1600.jpg 1600w, /images/bridge-2800.jpg 2800w"
@@ -39,10 +53,10 @@ export default function Home() {
               width={2800}
               height={1200}
               alt="A steel truss bridge in profile across still water at first light"
-              fetchPriority="high"
+              loading="lazy"
             />
           </Reveal>
-          <Reveal as="dl" y="1rem" delay={800} className="metrics">
+          <Reveal as="dl" y="1rem" onScroll delay={200} className="metrics">
             {metrics.map((m) => (
               <div key={m.label} className="metric">
                 <dt className="metric__label">{m.label}</dt>
