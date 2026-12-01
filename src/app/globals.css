@@ -1162,10 +1162,12 @@ body {
 }
 .mm-elias .ea-name-last {
   font-size: 30cqw;
-  margin-top: 5cqw;
 }
 /* Phones and tablets: the portrait stands on the paper at the right, its head over MEZA's Z, so M and E read */
 @media not all and (min-width: 1024px) and (min-aspect-ratio: 5/4) {
+  .mm-elias .ea-name-last {
+    margin-top: 5cqw;
+  }
   .mm-elias .ea-portrait {
     top: 20cqw;
     left: auto;
@@ -1179,8 +1181,8 @@ body {
 @media (min-width: 1024px) and (min-aspect-ratio: 5/4) {
   .mm-elias .ea-canvas {
     --ea-last-top: calc(var(--ea-top) + 186 * var(--ea-u));
-    /* The portrait stands just past MEZA's M, so the M reads in full beside it */
-    --ea-portrait-left: max(100cqw - 640 * var(--ea-u), 221px);
+    /* The portrait stands over MEZA's Z, so M, E and A read in full around it */
+    --ea-portrait-left: max(100cqw - 515 * var(--ea-u), 221px);
   }
   .mm-elias .ea-name-first {
     font-size: calc(226 * var(--ea-u));
