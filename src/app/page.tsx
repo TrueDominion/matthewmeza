@@ -31,10 +31,10 @@ export default function Home() {
           description: hero.subline,
         }}
         portrait={{
-          src: "/images/portrait-cutout.webp",
-          alt: "Matthew Meza in a grey linen jacket and white shirt",
-          width: 1240,
-          height: 1400,
+          src: "/images/portrait-studio.webp",
+          alt: "Matthew Meza in a grey linen blazer and white shirt",
+          width: 907,
+          height: 1600,
         }}
         socialLinks={[
           { label: "LinkedIn", href: site.linkedin },
