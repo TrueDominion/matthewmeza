@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { approach, capabilities, connect, focus, framework, hero, metrics, site } from "@/content";
 import { Elias } from "@/components/ui/elias-author-hero";
+import { ThemeToggle } from "@/components/Header";
 import { Reveal } from "@/components/Reveal";
 import { Section, SectionHead } from "@/components/Section";
 import { ArrowRight, LinkedIn, Mail } from "@/components/Icons";
@@ -22,6 +23,7 @@ export default function Home() {
             { label: "About", href: "/about/" },
           ],
         }}
+        navActions={<ThemeToggle />}
         navCta={{ label: "Get in touch", href: `mailto:${site.email}` }}
         navStatus={{ label: site.role, detail: "Al Ain, UAE" }}
         name={{ first: "Matthew", last: "Meza" }}

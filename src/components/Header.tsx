@@ -9,7 +9,7 @@ import { ArrowRight, Close, Menu, Moon, Sun } from "./Icons";
 
 type Theme = "light" | "dark";
 
-function ThemeToggle() {
+export function ThemeToggle() {
   const [theme, setTheme] = useState<Theme | null>(null);
 
   useEffect(() => {

@@ -17,7 +17,7 @@
  */
 
 import { createContext, Fragment, useCallback, useContext, useEffect, useId, useRef, useState, useSyncExternalStore } from 'react'
-import type { PointerEvent as ReactPointerEvent, SVGProps } from 'react'
+import type { PointerEvent as ReactPointerEvent, ReactNode, SVGProps } from 'react'
 import { animate, AnimatePresence, domAnimation, LazyMotion, m, useMotionTemplate, useMotionValue, useReducedMotion, useSpring, useTransform } from 'motion/react'
 import type { MotionStyle, Transition } from 'motion/react'
 import { ArrowRightIcon, ArrowUpRightIcon } from 'lucide-react'
@@ -130,6 +130,8 @@ export interface EliasProps {
   navLinks?: { left: EliasNavItem[]; right: EliasNavItem[] }
   /** The navbar's call-to-action button. Default: not shown */
   navCta?: { label: string; href: string }
+  /** Extra controls placed just before the call-to-action, e.g. a theme toggle. Default: none */
+  navActions?: ReactNode
   /** The status note at the navbar's left edge (label and detail). Default: empty */
   navStatus?: { label: string; detail: string }
   /** The two giant name lines: the first in the accent colour, the second in ink. Default: empty */
@@ -194,6 +196,7 @@ interface EliasContextValue {
   BRAND: { name: string; href: string }
   NAV_LINKS: { left: EliasNavItem[]; right: EliasNavItem[] }
   NAV_CTA: { label: string; href: string } | undefined
+  NAV_ACTIONS: ReactNode
   NAV_STATUS: { label: string; detail: string }
   NAME: { first: string; last: string }
   INTRO: { roles: string[]; headline: string[]; description: string }
@@ -849,7 +852,7 @@ const NavLink = ({ label, href, active = false, step }: NavLinkProps) => {
 
 const HeroNavbar = () => {
   // Hooks
-  const { BRAND, MOTION, NAV_CTA, NAV_LINKS, NAV_STATUS } = useElias()
+  const { BRAND, MOTION, NAV_ACTIONS, NAV_CTA, NAV_LINKS, NAV_STATUS } = useElias()
   const reduceMotion = useReduce()
   const started = useIntroStarted()
 
@@ -905,6 +908,7 @@ const HeroNavbar = () => {
           animate={started ? { opacity: 1, transform: 'translateY(0px)' } : undefined}
           transition={reveal(reduceMotion, MOTION.delays.nav + 0.15 + right.length * 0.08, 0.8)}
         >
+          {NAV_ACTIONS}
           {NAV_CTA && <InkButton label={NAV_CTA.label} href={NAV_CTA.href} icon='up-right' />}
         </m.div>
       </nav>
@@ -1936,6 +1940,9 @@ const BLOCK_CSS = `/* Theme tokens of the block (its @theme), scoped to the comp
   grid-row: 1;
   grid-column: 1 / -1;
   justify-self: end;
+  display: flex;
+  align-items: center;
+  gap: 10px;
 }
 
 .ea-nav-left,
@@ -3275,6 +3282,7 @@ const Elias = ({
   brand = { name: '', href: '#' },
   navLinks = { left: [], right: [] },
   navCta,
+  navActions,
   navStatus = { label: '', detail: '' },
   name = { first: '', last: '' },
   intro = { roles: [], headline: [], description: '' },
@@ -3292,6 +3300,7 @@ const Elias = ({
     BRAND: brand,
     NAV_LINKS: navLinks,
     NAV_CTA: navCta,
+    NAV_ACTIONS: navActions,
     NAV_STATUS: navStatus,
     NAME: name,
     INTRO: intro,
