@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { ValueFramework } from "@/components/frameworks/ValueFramework";
-import { FrameworkInPractice } from "@/components/frameworks/FrameworkInPractice";
 import { Reveal } from "@/components/Reveal";
 
 const description =
@@ -31,17 +30,6 @@ export default function ValueCreationPage() {
       <Reveal delay={400}>
         <ValueFramework />
       </Reveal>
-      <section className="framework-practice" aria-labelledby="in-practice">
-        <Reveal as="header" className="section-head section-head--center" y="0.25rem" onScroll>
-          <p className="eyebrow eyebrow--center">In practice</p>
-          <h2 id="in-practice">The same loop, every month</h2>
-          <p className="lede">
-            Analysis feeds the plan, every decision faces one test, and the forecast is read
-            against what has already closed.
-          </p>
-        </Reveal>
-        <FrameworkInPractice />
-      </section>
     </div>
   );
 }
