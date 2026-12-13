@@ -1208,7 +1208,3 @@ body {
   margin-top: clamp(32px, 5vw, 64px);
 }
 
-/* Framework page: "In practice" bento (src/components/ui/ink-orbit-features.tsx, skin="host") */
-.framework-practice {
-  margin-top: clamp(72px, 10vw, 128px);
-}

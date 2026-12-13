@@ -59,6 +59,7 @@ export const NODES: Record<NodeId, FrameworkNode> = {
     id: "goal",
     eyebrow: "Objective",
     title: "Maximize long term shareholder wealth",
+    short: "Objective",
     question:
       "Does this decision raise the present value of future free cash flow, after pricing its risk?",
     levers: ["Every decision below is tested against this one criterion"],
@@ -156,6 +157,7 @@ export const NODES: Record<NodeId, FrameworkNode> = {
     id: "risk",
     eyebrow: "Outcome",
     title: "Risk and return profile",
+    short: "Risk and return",
     question: "Is the return we deliver worth the risk investors perceive?",
     levers: ["Investor perception of performance", "Financial environment factors"],
     measures: ["Cost of capital and beta", "Credit spreads and rating", "Earnings volatility"],
@@ -167,6 +169,7 @@ export const NODES: Record<NodeId, FrameworkNode> = {
     id: "valuation",
     eyebrow: "Scoreboard",
     title: "Resulting valuation in the market",
+    short: "Valuation",
     question: "What is the market's verdict on our decisions?",
     levers: ["Not a lever: the result of every lever above"],
     measures: ["Market or implied value", "EV / EBITDA vs. peers", "Market to book vs. ROE"],
