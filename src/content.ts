@@ -150,10 +150,9 @@ export const about = {
   ],
   glance: [
     { label: "Role", value: "Chief Financial Officer, Kanad Hospital" },
-    { label: "Mandate", value: "Finance, Revenue Cycle, Patient Access, IT and Medical Records, Supply Chain" },
-    { label: "Reports to", value: "The Board" },
-    { label: "Before", value: "Operations leadership, Amazon" },
-    { label: "Education", value: "Johns Hopkins Carey, Executive MBA" },
+    { label: "Mandate", value: "Finance, Revenue Cycle, Patient Access, IT and Medical Records, Supply Chain, Marketing" },
+    { label: "Before", value: "Operations Manager, Amazon" },
+    { label: "Education", value: "Johns Hopkins Carey MBA · Liberty University BBA" },
   ],
   method: {
     title: "How he works",
@@ -182,27 +181,35 @@ export const about = {
       role: "Chief Financial Officer · Al Ain, UAE",
       when: "Present",
       points: [
-        "Leads Finance, Revenue Cycle, Patient Access, IT and Medical Records, and Supply Chain under one executive mandate, reporting to the Board.",
-        "Runs revenue cycle management end to end: claims, payer contracts, denial management and IFRS 9 compliant receivables.",
-        "Built board-level financial governance from inception: zero-based budgeting, variance reporting, IFRS-compliant accounting and capital allocation discipline.",
-        "Cut procurement cycle time by a third by applying continuous improvement to supply chain, vendor governance and inventory.",
-        "Led the hospital's ERP implementation from system selection to go-live, and developed the internal talent to run it.",
+        "Leads six functions under one executive mandate: Finance, Revenue Cycle, Patient Access, IT and Medical Records, Supply Chain, and Marketing.",
+        "Rebuilt financial governance from the ground up: zero-based budgeting, rolling forecasts, monthly variance reviews and capital requests tied to return.",
+        "Led the SAP S/4HANA finance implementation (FICO and Funds Management) from selection to go-live, so budget limits are enforced by the system, not by memo.",
+        "Rolled out Microsoft Fabric analytics, bringing finance, operations and clinical data into one set of live dashboards. Earned Diamond Category recognition for data governance among 9,000 institutions.",
+        "Directed the revenue cycle vendor transition to a hybrid insourced model, putting claims, denials and collections under the hospital's direct control.",
+        "Cut procurement cycle time by a third, automated pharmacy and consumables replenishment hospital-wide at 100% ERP transaction accuracy, and brought 500+ supplier contracts under one governed system.",
       ],
     },
     {
       org: "Amazon",
-      role: "Operations Leadership",
+      role: "Operations Manager · San Antonio, Texas and Fresno, California",
       when: "Prior",
       points: [
-        "Oversaw $200M+ in inventory across robotics-enabled fulfillment operations at peak throughput.",
-        "Led teams of 125+ associates with metric-driven accountability frameworks.",
+        "Launched operations at SAT3, North America's largest robotics fulfillment center, coordinating 4M+ units a day through record network peaks.",
+        "Led 125+ associates responsible for $200M in inventory, lifting his team from 27th to 5th in the site's rankings within six months.",
+        "Led through servant leadership, earning the trust of Safety, HR, IT, Learning and Controls and turning support teams into partners in the shift's results.",
+        "Built labor utilization and throughput models with data engineering and finance, cutting indirect labor cost by 8%.",
+        "Personally ranked first of 87 managers on Amazon's Safety Leadership Index.",
       ],
     },
   ],
   education: [
     {
       org: "Johns Hopkins University, Carey Business School",
-      detail: "Executive MBA, 2026 · Co-Terminal Certificate in Investments",
+      detail: "MBA, Financial Management; Public and Private Leadership · Graduate Certificate in Investments · 2026",
+    },
+    {
+      org: "Liberty University",
+      detail: "BBA, Marketing Analytics · 2019",
     },
   ],
 };

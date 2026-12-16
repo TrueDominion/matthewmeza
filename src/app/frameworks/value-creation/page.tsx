@@ -23,7 +23,7 @@ export default function ValueCreationPage() {
           score, and the score feeds the next round of analysis.
         </p>
         <p className="fine">
-          Adapted from Johns Hopkins Carey Business School EMBA coursework, translated for hospital
+          Adapted from Johns Hopkins Carey Business School MBA coursework, translated for hospital
           finance.
         </p>
       </Reveal>

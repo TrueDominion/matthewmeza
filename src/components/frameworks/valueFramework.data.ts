@@ -1,6 +1,6 @@
 /*
  * Financial management framework: how the finance function creates value.
- * Source: Johns Hopkins Carey EMBA, corporate finance coursework.
+ * Source: Johns Hopkins Carey MBA, corporate finance coursework.
  * Each node carries the course concept plus an operating translation for a
  * private, mission-driven hospital.
  */
