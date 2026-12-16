@@ -53,8 +53,32 @@ export default function About() {
           ))}
         </Reveal>
 
+        <Reveal as="dl" y="0.5rem" delay={450} className="glance">
+          {about.glance.map((g) => (
+            <div key={g.label} className="glance__row">
+              <dt className="mono">{g.label}</dt>
+              <dd>{g.value}</dd>
+            </div>
+          ))}
+        </Reveal>
+
+        <Reveal as="section" aria-labelledby="method" className="about__block" onScroll y="1rem" duration={1400}>
+          <p className="eyebrow">01 / Method</p>
+          <h2 id="method">{about.method.title}</h2>
+          <p className="about__thesis">{about.method.thesis}</p>
+          <ol className="levers">
+            {about.method.levers.map((l, i) => (
+              <li key={l.name} className="lever">
+                <span className="mono lever__num">{String(i + 1).padStart(2, "0")} / {l.name}</span>
+                <h3>{l.line}</h3>
+                <p>{l.body}</p>
+              </li>
+            ))}
+          </ol>
+        </Reveal>
+
         <Reveal as="section" aria-labelledby="experience" className="about__block" onScroll y="1rem" duration={1400}>
-          <p className="eyebrow">01 / Experience</p>
+          <p className="eyebrow">02 / Experience</p>
           <h2 id="experience">Experience</h2>
           {about.experience.map((e) => (
             <article key={e.org} className="role">
@@ -73,7 +97,7 @@ export default function About() {
         </Reveal>
 
         <Reveal as="section" aria-labelledby="education" className="about__block" onScroll y="1rem" duration={1400}>
-          <p className="eyebrow">02 / Education</p>
+          <p className="eyebrow">03 / Education</p>
           <h2 id="education">Education</h2>
           {about.education.map((e) => (
             <article key={e.org} className="role">

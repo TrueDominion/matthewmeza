@@ -35,7 +35,7 @@ export const metrics = [
   { value: "33%", label: "Procurement cycle reduction", context: "Hospital supply chain" },
   { value: "$200M+", label: "Inventory oversight", context: "Amazon operations" },
   { value: "6", label: "Functions consolidated", context: "One executive mandate" },
-  { value: "2", label: "ERP implementations", context: "Selection to go-live" },
+  { value: "1", label: "ERP implementation", context: "Selection to go-live" },
 ];
 
 export const approach = {
@@ -143,21 +143,50 @@ export const connect = {
 
 export const about = {
   title: "About",
-  description: `${site.name}, CFO and strategy and operations executive based in Al Ain, UAE.`,
+  description: `${site.name}, Chief Financial Officer in UAE healthcare. Operations discipline, finance judgement. Ex-Amazon, Johns Hopkins MBA.`,
   intro: [
-    "The executives who create the most durable value are not the deepest experts in one world. They are the ones who carry operational intelligence across contexts that never otherwise communicate.",
-    "Matthew builds the financial and operational infrastructure that lets complex organizations perform at their ceiling, regardless of sector. Not by importing best practices from adjacent industries, but by living in radically different worlds and translating what he finds.",
+    "Matthew Meza is a Chief Financial Officer in UAE healthcare. He takes functions that run on effort and makes them run on standards.",
+    "At Amazon he led operations at scale: $200M+ in inventory, 125+ associates and metric-driven accountability. In a hospital the constraint is different: mission integrity, regulation and trust, not margin alone. He carries both, and works by one contrast: operations discipline, finance judgement.",
   ],
+  glance: [
+    { label: "Role", value: "Chief Financial Officer, Kanad Hospital" },
+    { label: "Mandate", value: "Finance, Revenue Cycle, Patient Access, IT and Medical Records, Supply Chain" },
+    { label: "Reports to", value: "The Board" },
+    { label: "Before", value: "Operations leadership, Amazon" },
+    { label: "Education", value: "Johns Hopkins Carey, Executive MBA" },
+  ],
+  method: {
+    title: "How he works",
+    thesis: "Transformation fails at the people level, not the policy level. Most finance leaders stop at the first two.",
+    levers: [
+      {
+        name: "Policy",
+        line: "Write down the best standard.",
+        body: "Governance, delegation of authority, budget control and board reporting, documented so the standard outlasts the person who set it.",
+      },
+      {
+        name: "Process",
+        line: "Make the right thing the easy thing.",
+        body: "The close, forecasting, claims, procurement and the ERP, designed so the system nudges the right behaviour.",
+      },
+      {
+        name: "People",
+        line: "Build teams that perform and serve.",
+        body: "Internal talent, clear accountability and successors who can run it without him.",
+      },
+    ],
+  },
   experience: [
     {
       org: "Kanad Hospital",
       role: "Chief Financial Officer · Al Ain, UAE",
       when: "Present",
       points: [
-        "Consolidated leadership of finance, revenue cycle, IT, supply chain, patient access, and marketing under a single executive mandate with full P&L ownership.",
-        "Designed and deployed board-level financial governance: zero-based budgeting, real-time variance reporting, IFRS-compliant accounting, and capital allocation discipline.",
-        "Cut procurement cycle time by a third through a continuous improvement framework applied to supply chain, vendor governance, and inventory.",
-        "Owned ERP implementation from system selection through go-live, building internal talent at every layer.",
+        "Leads Finance, Revenue Cycle, Patient Access, IT and Medical Records, and Supply Chain under one executive mandate, reporting to the Board.",
+        "Runs revenue cycle management end to end: claims, payer contracts, denial management and IFRS 9 compliant receivables.",
+        "Built board-level financial governance from inception: zero-based budgeting, variance reporting, IFRS-compliant accounting and capital allocation discipline.",
+        "Cut procurement cycle time by a third by applying continuous improvement to supply chain, vendor governance and inventory.",
+        "Led the hospital's ERP implementation from system selection to go-live, and developed the internal talent to run it.",
       ],
     },
     {
@@ -172,7 +201,7 @@ export const about = {
   ],
   education: [
     {
-      org: "Johns Hopkins University",
+      org: "Johns Hopkins University, Carey Business School",
       detail: "Executive MBA, 2026 · Co-Terminal Certificate in Investments",
     },
   ],
