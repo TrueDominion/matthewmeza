@@ -213,3 +213,19 @@ export const about = {
     },
   ],
 };
+
+export const writing = {
+  title: "Writing",
+  href: "/writing/",
+  description: `Articles by ${site.name} on policy, process and people.`,
+  eyebrow: "Policy / Process / People",
+  empty: "Nothing published yet.",
+  leverLabel: "Lever",
+  // Keys match the "lever" field in content/writing/*.md
+  levers: { policy: "Policy", process: "Process", people: "People" },
+  author: {
+    before: "Written by",
+    after: "a Chief Financial Officer in UAE healthcare.",
+  },
+  pager: { label: "More writing", previous: "Previous", next: "Next" },
+};

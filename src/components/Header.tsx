@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { nav, site } from "@/content";
+import { site, type nav as siteNav } from "@/content";
 import { Lockup } from "./Brand";
 import { ArrowRight, Close, Menu, Moon, Sun } from "./Icons";
 
@@ -37,7 +37,7 @@ export function ThemeToggle() {
   );
 }
 
-export function Header() {
+export function Header({ nav }: { nav: typeof siteNav }) {
   const pathname = usePathname() || "/";
   const [open, setOpen] = useState(false);
 

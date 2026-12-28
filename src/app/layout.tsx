@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { DM_Sans, IBM_Plex_Mono, Inter } from "next/font/google";
 import { site } from "@/content";
+import { getNav } from "@/lib/writing";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { Reveal } from "@/components/Reveal";
@@ -94,7 +95,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Reveal className="page-backdrop" aria-hidden="true">
           <div className="page-backdrop__grid" />
         </Reveal>
-        <Header />
+        <Header nav={getNav()} />
         <main id="main">{children}</main>
         <Footer />
         <RevealObserver />
