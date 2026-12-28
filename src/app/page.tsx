@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { approach, capabilities, connect, focus, framework, hero, metrics, site } from "@/content";
+import { approach, capabilities, connect, focus, framework, hero, metrics, site, writing } from "@/content";
+import { getArticles } from "@/lib/writing";
 import { Elias } from "@/components/ui/elias-author-hero";
 import { ThemeToggle } from "@/components/Header";
 import { Reveal } from "@/components/Reveal";
@@ -7,16 +8,20 @@ import { Section, SectionHead } from "@/components/Section";
 import { ArrowRight, LinkedIn, Mail } from "@/components/Icons";
 
 export default function Home() {
+  const hasArticles = getArticles().length > 0;
+
   return (
     <>
       {/* Hero: editorial name, cut-out portrait and the home navbar */}
       <Elias
-        className="mm-elias"
+        className={hasArticles ? "mm-elias mm-elias--five-links" : "mm-elias"}
         brand={{ name: "Meza", href: "/" }}
         navLinks={{
           left: [
             { label: "Approach", href: "#approach" },
             { label: "Capabilities", href: "#capabilities" },
+            // On the left, because the right side also holds the toggle and contact button
+            ...(hasArticles ? [{ label: writing.title, href: writing.href }] : []),
           ],
           right: [
             { label: "Frameworks", href: framework.href },

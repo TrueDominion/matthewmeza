@@ -1101,6 +1101,125 @@ img {
   }
 }
 
+/* ---------- Writing ---------- */
+
+/* One reading column: 32em of DM Sans is about 65 characters a line. */
+.writing {
+  --measure: 32em;
+  font-size: 19px;
+  max-width: calc(var(--measure) + 2 * var(--gutter));
+  padding-top: clamp(40px, 6vw, 80px);
+  padding-bottom: clamp(64px, 8vw, 96px);
+}
+.writing__empty {
+  color: var(--muted);
+}
+.writing__list {
+  margin-top: clamp(32px, 5vw, 48px);
+}
+.writing__item {
+  padding: 28px 0;
+  border-top: 1px solid var(--line);
+}
+.writing__item h2 {
+  font-size: clamp(24px, 3vw, 28px);
+  line-height: 1.2;
+}
+.writing__item h2 a {
+  text-decoration: none;
+}
+.writing__item h2 a:hover {
+  text-decoration: underline;
+  text-decoration-color: var(--orange);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.18em;
+}
+.writing__meta {
+  margin-bottom: 10px;
+  font-size: 12px;
+  color: var(--muted);
+}
+.writing__summary {
+  margin-top: 10px;
+  font-size: 17px;
+  color: var(--muted);
+}
+
+.article__title {
+  font-size: clamp(34px, 5.4vw, 52px);
+  line-height: 1.12;
+  overflow-wrap: break-word;
+}
+.article__body {
+  margin-top: clamp(28px, 4vw, 44px);
+  line-height: 1.7;
+  overflow-wrap: break-word;
+}
+.article__body p + p {
+  margin-top: 1.25em;
+}
+.article__author {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 24px;
+  margin-top: clamp(40px, 6vw, 56px);
+  padding-top: 24px;
+  border-top: 1px solid var(--line-strong);
+  font-size: 17px;
+}
+.article__author p {
+  flex: 1 1 18em;
+}
+.article__author p a {
+  font-weight: 500;
+  text-decoration-color: var(--orange);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.2em;
+}
+.pager {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-top: 40px;
+}
+.pager__link {
+  display: block;
+  padding: 18px 20px;
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius);
+  background: var(--card);
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 1.35;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  transition: border-color 160ms ease;
+}
+.pager__link:hover {
+  border-color: var(--line-strong);
+}
+.pager__link--next {
+  grid-column: 2;
+  text-align: right;
+}
+.pager__link .mono {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--muted);
+}
+@media (max-width: 560px) {
+  .pager {
+    grid-template-columns: 1fr;
+  }
+  .pager__link--next {
+    grid-column: auto;
+  }
+}
+
 /* ---------- Framework page & 404 ---------- */
 
 .framework-page {
@@ -1236,6 +1355,32 @@ body {
 }
 .mm-elias a {
   text-decoration: none;
+}
+/* The home navbar was spaced for four links. These limits make room for Writing, and apply only when it shows. */
+@media (max-width: 639px) {
+  .mm-elias--five-links .ea-nav-link {
+    font-size: clamp(10px, 2.95vw, 13px);
+    letter-spacing: 0.02em;
+  }
+}
+@media (min-width: 640px) {
+  .mm-elias--five-links .ea-nav {
+    --ea-nav-gap: clamp(16px, 2.2vw, 22px);
+  }
+}
+@media (min-width: 1440px) {
+  .mm-elias--five-links .ea-nav {
+    --ea-nav-gap: 40px;
+  }
+}
+@media (min-width: 640px) and (max-width: 767px) {
+  .mm-elias--five-links .ea-nav {
+    --ea-nav-gap: 10px;
+  }
+  .mm-elias--five-links .ea-nav-link {
+    font-size: 12px;
+    letter-spacing: 0.03em;
+  }
 }
 .mm-elias .ea-cta {
   border-color: var(--line-strong);

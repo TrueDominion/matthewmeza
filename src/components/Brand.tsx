@@ -3,7 +3,7 @@
  * Strokes use currentColor (graphite on paper, paper on graphite or navy);
  * nodes are always Signal Orange. Do not recolor, stretch, rotate or add effects.
  */
-const NODES: [number, number][] = [
+export const NODES: [number, number][] = [
   [10, 86],
   [55, 14],
   [100, 86],
@@ -11,7 +11,7 @@ const NODES: [number, number][] = [
   [190, 86],
 ];
 
-const MEMBERS = [
+export const MEMBERS = [
   "M10 86 L55 14 L100 86 L145 14 L190 86",
   "M55 14 L55 62 M10 86 L55 62 L100 86",
   "M145 14 L145 62 M100 86 L145 62 L190 86",
