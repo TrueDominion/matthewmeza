@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { LinkedIn } from "@/components/Icons";
 import { Reveal } from "@/components/Reveal";
 import { site, writing } from "@/content";
 import type { Article } from "@/lib/writing";
@@ -47,12 +46,11 @@ export function ArticlePage({ article, previous, next }: { article: Article; pre
             <p key={i}>{p}</p>
           ))}
         </div>
-        <footer className="article__author">
-          <p>
-            {writing.author.before} <Link href="/about/">{site.name}</Link>, {writing.author.after}
-          </p>
-          <a className="btn btn--secondary btn--sm" href={site.linkedin} target="_blank" rel="noopener noreferrer">
-            <LinkedIn size={16} /> LinkedIn
+        <footer className="article__author eyebrow">
+          <Link href="/about/">{site.name}</Link>
+          <span aria-hidden="true">/</span>
+          <a href={site.linkedin} target="_blank" rel="noopener noreferrer">
+            LinkedIn
           </a>
         </footer>
       </article>

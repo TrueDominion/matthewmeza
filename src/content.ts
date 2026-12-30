@@ -223,9 +223,5 @@ export const writing = {
   leverLabel: "Lever",
   // Keys match the "lever" field in content/writing/*.md
   levers: { policy: "Policy", process: "Process", people: "People" },
-  author: {
-    before: "Written by",
-    after: "a Chief Financial Officer in UAE healthcare.",
-  },
   pager: { label: "More writing", previous: "Previous", next: "Next" },
 };
