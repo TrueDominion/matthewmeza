@@ -1158,25 +1158,21 @@ img {
 .article__body p + p {
   margin-top: 1.25em;
 }
+/* A quiet sign-off: the eyebrow's dot and mono type, one step smaller. */
 .article__author {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px 24px;
-  margin-top: clamp(40px, 6vw, 56px);
-  padding-top: 24px;
-  border-top: 1px solid var(--line-strong);
-  font-size: 17px;
+  margin: clamp(32px, 5vw, 48px) 0 0;
+  font-size: 12px;
 }
-.article__author p {
-  flex: 1 1 18em;
+.article__author a {
+  padding: 6px 0;
+  text-decoration: none;
 }
-.article__author p a {
-  font-weight: 500;
+.article__author a:hover {
+  color: var(--fg);
+  text-decoration: underline;
   text-decoration-color: var(--orange);
   text-decoration-thickness: 2px;
-  text-underline-offset: 0.2em;
+  text-underline-offset: 0.3em;
 }
 .pager {
   display: grid;
